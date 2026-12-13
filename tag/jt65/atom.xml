@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title type="text">Posts tagged with jt65: The Blog of M0ORI: Interesting Ham Radio Observations</title><id>https://blog.m0ori.com/atom.xml</id><updated>2026-12-13 00:07:03 UTC</updated><link href="https://blog.m0ori.com/tag/jt65"/><entry><id>jt-ft-modes-are-kind-of-impersonal-yet-ubiquitous</id><title type="text">JT/FT modes are kind of impersonal, yet ubiquitous</title><updated>2026-12-13 00:07:03 UTC</updated><author><name>Ember Dart</name></author><content type="html">&lt;p&gt;&lt;em&gt;Hello! This post is two years coming!&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;It feels to me that some digital modes such as JT/FT can be sort of impersonal, yet they are often all I hear on whichever bands are accessible at the time.&lt;/p&gt;
+&lt;p&gt;If you haven't heard of FT8 or FT4, they are short term (15 seconds in the case of FT8, 7.5 in the case of FT4) constant-length message modes and there still others that started the trend off, such as JT65 or JT9, which go over a few minutes.&lt;/p&gt;
+&lt;p&gt;I can kind of understand that in WSPR, in which over five minutes you find out where you've been heard, but this is a slightly more bidirectional format, and I expected a little bit of personalisation in it.&lt;/p&gt;
+&lt;p&gt;They don't often let you do much more than a set standard format for a QSO, the complete format is, in essence:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;1. A -&amp;gt; CQ CALLA [QTH]
+2. B -&amp;gt; CALLA CALLB [QTH]
+3. A -&amp;gt; CALLB CALLA [SIG REPORT]
+4. B -&amp;gt; CALLA CALLB [SIG REPORT]
+5. A -&amp;gt; CALLB CALLA [REPORT CONFIRMED + 73]
+6. B -&amp;gt; CALLA CALLB 73&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;and then the report is fully logged and sent through the various servers to show yourself up on a map.&lt;/p&gt;
+&lt;p&gt;It can be fun as a practice, but so many people do it (at least the higher-powered stations that I hear from Exeter) that it kind of gets old that you can't say something nice, original or unique using the seemingly second most common digital protocol (I take it that it's still behind CW).&lt;/p&gt;
+&lt;p&gt;I guess it's back to more free modes, like PSK, for me, if there's still someone listening.&lt;/p&gt;
+&lt;p&gt;Till next time.&lt;/p&gt;</content><link href="https://blog.m0ori.com/post/2026/12/jt-ft-modes-are-kind-of-impersonal-yet-ubiquitous"/></entry></feed>
